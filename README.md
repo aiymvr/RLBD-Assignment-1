@@ -57,8 +57,8 @@ The best-performing values among the tested settings were:
 | File | Description |
 |---|---|
 | `RLBD1.ipynb` | Complete implementation and experiments |
-| `dataset.csv` | Generated contextual dataset |
-| `Report_RLBD.pdf` | Experimental report, visualizations, and conclusions |
+| `synthetic_log.csv` | Generated contextual dataset |
+| `RLBD1_Report.pdf` | Experimental report, visualizations, and conclusions |
 | `README.md` | Project documentation |
 
 ## Technologies
